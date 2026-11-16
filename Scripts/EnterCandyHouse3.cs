@@ -11,8 +11,8 @@ public class EnterCandyHouse3 : MonoBehaviour
     public GameObject elf;
      public TextMeshProUGUI dogDialogue;
     public GameObject dog_bubble;
-    private string[] dogSentences = {"Zzzzz....."};
-    private string[] dogSentences1 = {"Thanks for the milk.\r\nHere is an old bone if you want it."};
+    private string[] dogSentences = {"Ruff. Ruff."};
+    private string[] dogSentences1 = {"Make no bones about it\r\nI love a delicious bone!"};
     private int dogIndex = 0;
     private float typingSpeed = 0.01f;
     //public Animator animator;
