@@ -12,12 +12,13 @@ public class EnterCandyHouse3 : MonoBehaviour
      public TextMeshProUGUI dogDialogue;
     public GameObject dog_bubble;
     private string[] dogSentences = {"Ruff. Ruff."};
-    private string[] dogSentences1 = {"Make no bones about it\r\nI love a delicious bone!"};
+    private string[] dogSentences1 = {"Make no bones about it\r\nI love a delicious bone!\r\nWould you like some candy?"};
     private int dogIndex = 0;
     private float typingSpeed = 0.01f;
     //public Animator animator;
     public Animator animator_elf;
     public EnterCandyHouse2 enterCandyHouse2;
+    public bool holdingCandyCane = false;
 
     void Start()
     {
@@ -41,6 +42,7 @@ public class EnterCandyHouse3 : MonoBehaviour
             //animator.SetBool("Waking", true);
             animator_elf.SetBool("Bone", false);
             animator_elf.SetBool("Candy Cane", true);
+            holdingCandyCane = true;
             Invoke("Wake", 2f);
         }
         else

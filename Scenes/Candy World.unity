@@ -4393,7 +4393,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -271.72, y: -131.36}
+  m_AnchoredPosition: {x: -272.01, y: -131.17}
   m_SizeDelta: {x: 0, y: 120}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1074254732
@@ -4983,6 +4983,7 @@ MonoBehaviour:
   dog_bubble: {fileID: 1370192697}
   animator_elf: {fileID: 1403087325}
   enterCandyHouse2: {fileID: 74910387}
+  holdingCandyCane: 0
 --- !u!61 &1245479849
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -9505,8 +9506,8 @@ MonoBehaviour:
   turtleDialogue: {fileID: 1115339213}
   turtle_bubble: {fileID: 1074254730}
   animator_elf: {fileID: 1403087325}
-  enterCandyHouse4: {fileID: 492672621}
-  holdingBone: 0
+  enterCandyHouse3: {fileID: 1245479848}
+  holdingTurnip: 0
 --- !u!61 &2031922944
 BoxCollider2D:
   m_ObjectHideFlags: 0

@@ -11,14 +11,14 @@ public class EnterCandyHouse1 : MonoBehaviour
     public GameObject elf;
     public TextMeshProUGUI turtleDialogue;
     public GameObject turtle_bubble;
-    private string[] turtleSentences = {"Zzzzz....."};
-    private string[] turtleSentences1 = {"Thanks for the milk.\r\nHere is an old bone if you want it."};
+    private string[] turtleSentences = {"Meep. Meep."};
+    private string[] turtleSentences1 = {"Yum! I have something sweet for you too...\r\na delicious turnip!"};
     private int catIndex = 0;
     private float typingSpeed = 0.01f;
     //public Animator animator;
     public Animator animator_elf;
-    public EnterCandyHouse4 enterCandyHouse4;
-    public bool holdingBone = false;
+    public EnterCandyHouse3 enterCandyHouse3;
+    public bool holdingTurnip = false;
 
     void Start()
     {
@@ -35,12 +35,12 @@ public class EnterCandyHouse1 : MonoBehaviour
         myCamera.mode = CameraMode.LockedPosition;
         myCamera.LockToPosition(new Vector3(-40f, 10.5f, -10));
         relocate = true;
-        if (enterCandyHouse4.holdingMilk)
+        if (enterCandyHouse3.holdingCandyCane)
         {
             //animator.SetBool("Waking", true);
-            animator_elf.SetBool("Milk", false);
-            animator_elf.SetBool("Bone", true);
-            holdingBone = true;
+            animator_elf.SetBool("Candy Cane", false);
+            animator_elf.SetBool("Turnip", true);
+            holdingTurnip = true;
             Invoke("Wake", 2f);
         }
         else
