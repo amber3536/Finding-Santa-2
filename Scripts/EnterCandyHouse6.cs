@@ -57,7 +57,7 @@ public class EnterCandyHouse6 : MonoBehaviour
     {
         if (relocate && Keyboard.current.spaceKey.isPressed)
         {   
-            elf.transform.position = new Vector3(33f, 15f, 0);
+            elf.transform.position = new Vector3(33f, 25.3f, 0);
             myCamera.ResumeFollow();
             relocate = false;
             //disappearTextBubbles();
