@@ -11,8 +11,8 @@ public class EnterCandyHouse6 : MonoBehaviour
     public GameObject elf;
      public TextMeshProUGUI snailDialogue;
     public GameObject snail_bubble;
-    private string[] snailSentences = {"Ruff. Ruff."};
-    private string[] snailSentences1 = {"Make no bones about it\r\nI love a delicious bone!\r\nWould you like some candy?"};
+    private string[] snailSentences = {"Meep."};
+    private string[] snailSentences1 = {"Turnipalicious! Have a cracker my friend!"};
     private int snailIndex = 0;
     private float typingSpeed = 0.01f;
     //public Animator animator;
@@ -22,12 +22,12 @@ public class EnterCandyHouse6 : MonoBehaviour
 
     void Start()
     {
-        // snail_bubble.SetActive(false);
+        snail_bubble.SetActive(false);
 
-        // ContentSizeFitter fitter3 = snail_bubble.GetComponent<ContentSizeFitter>();
+        ContentSizeFitter fitter3 = snail_bubble.GetComponent<ContentSizeFitter>();
 
-        // fitter3.horizontalFit = ContentSizeFitter.FitMode.PreferredSize;
-        // fitter3.verticalFit = ContentSizeFitter.FitMode.PreferredSize;
+        fitter3.horizontalFit = ContentSizeFitter.FitMode.PreferredSize;
+        fitter3.verticalFit = ContentSizeFitter.FitMode.PreferredSize;
 
     }
 
@@ -37,18 +37,18 @@ public class EnterCandyHouse6 : MonoBehaviour
         myCamera.LockToPosition(new Vector3(-40, 21, -10));
         relocate = true;
 
-        // if (enterCandyHouse2.holdingBone)
-        // {
-        //     //animator.SetBool("Waking", true);
-        //     animator_elf.SetBool("Bone", false);
-        //     animator_elf.SetBool("Candy Cane", true);
-        //     holdingCandyCane = true;
-        //     Invoke("Wake", 2f);
-        // }
-        // else
-        // {
-        //     Invoke("firstLines", 2f);
-        // }
+        if (enterCandyHouse2.holdingBone)
+        {
+            //animator.SetBool("Waking", true);
+            animator_elf.SetBool("Bone", false);
+            animator_elf.SetBool("Candy Cane", true);
+            holdingCandyCane = true;
+            Invoke("Wake", 2f);
+        }
+        else
+        {
+            Invoke("firstLines", 2f);
+        }
     }
 
 
