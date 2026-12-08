@@ -17,8 +17,8 @@ public class EnterCandyHouse6 : MonoBehaviour
     private float typingSpeed = 0.01f;
     //public Animator animator;
     public Animator animator_elf;
-    public EnterCandyHouse2 enterCandyHouse2;
-    public bool holdingCandyCane = false;
+    public EnterCandyHouse1 enterCandyHouse1;
+    public bool holdingCracker = false;
 
     void Start()
     {
@@ -37,12 +37,12 @@ public class EnterCandyHouse6 : MonoBehaviour
         myCamera.LockToPosition(new Vector3(-40, 21, -10));
         relocate = true;
 
-        if (enterCandyHouse2.holdingBone)
+        if (enterCandyHouse1.holdingTurnip)
         {
             //animator.SetBool("Waking", true);
-            animator_elf.SetBool("Bone", false);
-            animator_elf.SetBool("Candy Cane", true);
-            holdingCandyCane = true;
+            animator_elf.SetBool("Turnip", false);
+            animator_elf.SetBool("Cracker", true);
+            holdingCracker = true;
             Invoke("Wake", 2f);
         }
         else
